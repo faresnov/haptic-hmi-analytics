@@ -7,6 +7,14 @@ authors:
     family-names: Al-Shubeilat
     orcid: "https://orcid.org/0009-0005-3147-0691"
 repository-code: "https://github.com/faresnov/haptic-hmi-analytics"
-url: "https://faresnov.com/engineering"
+url: "https://faresnov.com/software/haptic-hmi-analytics"
 license: MIT
 version: "0.2.0"
+date-released: 2026-12-25
+keywords:
+  - "data-analysis"
+  - "haptics"
+  - "human-computer-interaction"
+  - "javascript"
+  - "research"
+  - "virtual-reality"
