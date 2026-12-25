@@ -1,4 +1,6 @@
-# Haptic Hmi Analytics
+# Haptic HMI Analytics
+
+**Reproducible haptic HMI research analysis.** Independent tools for task outcomes, paired observations and synthetic experimental data.
 
 [![Automated release](https://github.com/faresnov/haptic-hmi-analytics/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/haptic-hmi-analytics/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/haptic-hmi-analytics?include_prereleases)](https://github.com/faresnov/haptic-hmi-analytics/releases)
 
@@ -33,3 +35,10 @@ MIT. Contributions and issue reports welcome.
 - [Contributing](CONTRIBUTING.md)
 
 Current source version: **v0.2.0**.
+
+## Explore related projects
+
+- [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Local-first engineering analytics
+- [Battery Test Insights](https://github.com/faresnov/battery-test-insights) — Time-series investigation
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/haptic-hmi-analytics/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
