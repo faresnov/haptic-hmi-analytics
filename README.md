@@ -42,3 +42,7 @@ Current source version: **v0.2.0**.
 - [Battery Test Insights](https://github.com/faresnov/battery-test-insights) — Time-series investigation
 
 [All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/haptic-hmi-analytics/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Faresnov Engineering ecosystem
+
+Part of [Faresnov Engineering](https://faresnov.com/engineering). Reproducible HMI measurements remain a research-specific workflow; [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) is the independent manufacturing analytics flagship. See the [software hub](https://faresnov.com/engineering) for related tools and documentation.
