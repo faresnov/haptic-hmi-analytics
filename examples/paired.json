@@ -1,0 +1,42 @@
+[
+  {
+    "subject": "P1",
+    "condition": "A",
+    "seconds": 5,
+    "task": "select",
+    "trial": 1,
+    "success": true
+  },
+  {
+    "subject": "P1",
+    "condition": "B",
+    "seconds": 3,
+    "task": "select",
+    "trial": 1,
+    "success": true
+  },
+  {
+    "subject": "P2",
+    "condition": "A",
+    "seconds": 5,
+    "task": "select",
+    "trial": 1,
+    "success": true
+  },
+  {
+    "subject": "P2",
+    "condition": "B",
+    "seconds": 4,
+    "task": "select",
+    "trial": 1,
+    "success": true
+  },
+  {
+    "subject": "P3",
+    "condition": "A",
+    "seconds": 7,
+    "task": "select",
+    "trial": 1,
+    "success": true
+  }
+]

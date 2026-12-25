@@ -13,3 +13,24 @@ export function analyze(rows){
  }
  return [...groups.values()].sort((a,b)=>a.condition.localeCompare(b.condition)||a.task.localeCompare(b.task)).map(g=>({condition:g.condition,task:g.task,trials:g.trials,seconds:summarize(g.subjectSeconds),successRate:summarize(g.subjectSuccess)}));
 }
+export function comparePaired(rows, reference, comparison){
+ if(!reference||!comparison||reference===comparison)throw Error('Choose two distinct conditions');
+ analyze(rows); // validate input and duplicates first
+ const sets=new Map();
+ for(const r of rows){if(r.condition!==reference&&r.condition!==comparison)continue;
+  if(!sets.has(r.task))sets.set(r.task,new Map());const task=sets.get(r.task);
+  if(!task.has(r.subject))task.set(r.subject,new Map());const subject=task.get(r.subject);
+  if(!subject.has(r.condition))subject.set(r.condition,[]);subject.get(r.condition).push(r);
+ }
+ const mean=x=>x.reduce((a,b)=>a+b,0)/x.length;
+ return [...sets].sort(([a],[b])=>a.localeCompare(b)).map(([task,subjects])=>{
+  let referenceOnly=0,comparisonOnly=0;const seconds=[],success=[];
+  for(const subject of subjects.values()){
+   const a=subject.get(reference),b=subject.get(comparison);
+   if(!a){comparisonOnly++;continue;}if(!b){referenceOnly++;continue;}
+   seconds.push(mean(b.map(x=>x.seconds))-mean(a.map(x=>x.seconds)));
+   success.push(mean(b.map(x=>Number(x.success)))-mean(a.map(x=>Number(x.success))));
+  }
+  return {task,reference,comparison,paired:seconds.length,referenceOnly,comparisonOnly,secondsDelta:seconds.length?summarize(seconds):null,successRateDelta:success.length?summarize(success):null};
+ });
+}
