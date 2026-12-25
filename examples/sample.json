@@ -1,0 +1,194 @@
+[
+  {
+    "subject": "demo-1",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.65,
+    "success": false
+  },
+  {
+    "subject": "demo-1",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.88,
+    "success": true
+  },
+  {
+    "subject": "demo-2",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 4.11,
+    "success": true
+  },
+  {
+    "subject": "demo-2",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.34,
+    "success": true
+  },
+  {
+    "subject": "demo-3",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 4.57,
+    "success": true
+  },
+  {
+    "subject": "demo-3",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.8,
+    "success": true
+  },
+  {
+    "subject": "demo-4",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.65,
+    "success": true
+  },
+  {
+    "subject": "demo-4",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.88,
+    "success": false
+  },
+  {
+    "subject": "demo-5",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 4.11,
+    "success": true
+  },
+  {
+    "subject": "demo-5",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.34,
+    "success": true
+  },
+  {
+    "subject": "demo-6",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 1,
+    "seconds": 4.57,
+    "success": true
+  },
+  {
+    "subject": "demo-6",
+    "condition": "baseline",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.8,
+    "success": true
+  },
+  {
+    "subject": "demo-7",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3,
+    "success": true
+  },
+  {
+    "subject": "demo-7",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.23,
+    "success": true
+  },
+  {
+    "subject": "demo-8",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.46,
+    "success": false
+  },
+  {
+    "subject": "demo-8",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.69,
+    "success": true
+  },
+  {
+    "subject": "demo-9",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.92,
+    "success": true
+  },
+  {
+    "subject": "demo-9",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.15,
+    "success": true
+  },
+  {
+    "subject": "demo-10",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3,
+    "success": true
+  },
+  {
+    "subject": "demo-10",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.23,
+    "success": true
+  },
+  {
+    "subject": "demo-11",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.46,
+    "success": true
+  },
+  {
+    "subject": "demo-11",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 3.69,
+    "success": false
+  },
+  {
+    "subject": "demo-12",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 1,
+    "seconds": 3.92,
+    "success": true
+  },
+  {
+    "subject": "demo-12",
+    "condition": "feedback",
+    "task": "select",
+    "trial": 2,
+    "seconds": 4.15,
+    "success": true
+  }
+]

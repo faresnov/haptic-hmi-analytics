@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {analyze} from './analysis.mjs';
+const row=(subject,trial,seconds)=>({subject,trial,seconds,condition:'A',task:'select',success:true});
+test('weights participants equally even with unequal trial counts',()=>{const [g]=analyze([row('p1',1,2),row('p1',2,4),row('p2',1,7)]);assert.equal(g.seconds.mean,5);assert.equal(g.seconds.n,2);assert.equal(g.trials,3);});
+test('rejects duplicate and invalid trials',()=>{assert.throws(()=>analyze([row('p1',1,2),row('p1',1,2)]),/Duplicate/);assert.throws(()=>analyze([row('p1',1,-2)]),/Invalid/);});
